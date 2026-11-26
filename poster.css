@@ -1,0 +1,61 @@
+body{
+    background-image: url(sky.jpg);
+    background-size: cover;
+    background-position: fill;
+}
+
+.header{
+    background-image: url(HEADER\ TIK.png);
+    background-size: cover;
+    padding: 20px;
+    text-align: center;
+    height: 300px;
+}
+
+.header3{
+     background-image: url(HEADER\ TIK.png);
+    background-size: cover;
+    padding: 20px;
+    text-align: center;
+    height: 300px;
+}
+
+.gambar{
+    height: 1000px;
+    width: 700px;
+    background-size: cover;
+    background-image: url(POSTER\ SDGS\ KESEHATAV_GAMMA_95_13.png);
+    margin-top:30px;
+    border-radius: 15px;
+}
+
+.tujuan{
+    background-color: aquamarine;
+}
+
+.footer{
+    background-color: rgb(255, 107, 139);
+}
+
+.p{
+    margin: 30px auto;
+    width: 800px;
+    background-color: rgb(121, 188, 205);
+    background: linear-gradient(to right, #bfe1ff, #b7ffc2, #fff3cd);
+    color: rgb(36, 5, 114);
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px dotted rgb(246, 255, 212);
+    font-family: "be";
+    flex-direction: column;
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.p:hover{
+        transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
